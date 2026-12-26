@@ -1,0 +1,103 @@
+[
+ {
+  "rug_id": "K1",
+  "name": "Konya medallion",
+  "photo": "data/photos/K1.png",
+  "note": "Moth hole near the border.",
+  "boxes": [
+   {
+    "bbox": [
+     60,
+     70,
+     40,
+     30
+    ],
+    "category": "hole"
+   }
+  ]
+ },
+ {
+  "rug_id": "K2",
+  "name": "Sivas runner",
+  "photo": "data/photos/K2.png",
+  "note": "Tea spill; bottom edge is loose.",
+  "boxes": [
+   {
+    "bbox": [
+     185,
+     88,
+     70,
+     55
+    ],
+    "category": "stain"
+   }
+  ]
+ },
+ {
+  "rug_id": "K3",
+  "name": "Denizli stripe",
+  "photo": "data/photos/K3.png",
+  "note": null,
+  "boxes": [
+   {
+    "bbox": [
+     100,
+     70,
+     60,
+     40
+    ],
+    "category": "stain"
+   }
+  ]
+ },
+ {
+  "rug_id": "K4",
+  "name": "Kars checker",
+  "photo": "data/photos/K4.png",
+  "note": "Two spots, one goes right through.",
+  "boxes": [
+   {
+    "bbox": [
+     30,
+     40,
+     50,
+     44
+    ],
+    "category": "stain"
+   },
+   {
+    "bbox": [
+     230,
+     150,
+     26,
+     26
+    ],
+    "category": "hole"
+   }
+  ]
+ },
+ {
+  "rug_id": "K5",
+  "name": "Usak prayer rug",
+  "photo": "data/photos/K5.png",
+  "note": "Restored last spring.",
+  "boxes": []
+ },
+ {
+  "rug_id": "K6",
+  "name": "Malatya diamond",
+  "photo": "data/photos/K6.png",
+  "note": "Top edge unravelling.",
+  "boxes": [
+   {
+    "bbox": [
+     0,
+     0,
+     320,
+     22
+    ],
+    "category": "fraying"
+   }
+  ]
+ }
+]
